@@ -6,22 +6,39 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muralimohan-a-m/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:muralimuralimohan11@gmail.com) 
 
 ## 💻 Tech Stack:
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+
+
+![C]\([https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white))
+
+![C++]\([https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white))
+
+![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white))
+
+---
 
 ## 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muralimohan&show_icons=true&theme=radical)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Muralimohan &theme=ambient_gradient&hide_border=false)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan &theme=ambient_gradient&hide_border=false&layout=compact)
+![GitHub Streak]\([https://streak-stats.demolab.com/?user=Muralimohan](https://streak-stats.demolab.com/?user=Muralimohan) &theme=ambient_gradient&hide_border=false)
 
-## 🏆 GitHub Trophies
+![Top Languages]\([https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan](https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan) &theme=ambient_gradient&hide_border=false&layout=compact)
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Muralimohan &theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Muralimohan &color=blue)
+
+---
+
+## 🏆 GitHub Trophies:
+
+![GitHub Trophies]\([https://github-profile-trophy.vercel.app/?username=Muralimohan](https://github-profile-trophy.vercel.app/?username=Muralimohan) &theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
+
+![Profile Views]\([https://komarev.com/ghpvc/?username=Muralimohan](https://komarev.com/ghpvc/?username=Muralimohan) &color=blue)
+
+\<!-- Proudly created with GPRM ( [https://gprm.itsvg.in](https://gprm.itsvg.in) ) -->
+
+---
+
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
