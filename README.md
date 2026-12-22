@@ -12,16 +12,16 @@
 
 ## 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muralimohan A M &theme=ambient_gradient&hide_border=false&include_all_commits=false&count_private=false)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muralimohan &theme=ambient_gradient&hide_border=false&include_all_commits=false&count_private=false)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Muralimohan A M &theme=ambient_gradient&hide_border=false)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Muralimohan &theme=ambient_gradient&hide_border=false)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan A M &theme=ambient_gradient&hide_border=false&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan &theme=ambient_gradient&hide_border=false&layout=compact)
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Muralimohan A M &theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Muralimohan &theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Muralimohan A M &color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=Muralimohan &color=blue)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
