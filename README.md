@@ -23,9 +23,7 @@
 
 ---
 
-## 🏆 GitHub Trophies:
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Muralimohan&theme=radical&no-frame=true&no-bg=true)
 
 ---
 
