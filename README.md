@@ -25,21 +25,3 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Muralimohan A M &color=blue)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-## 📊 GitHub Stats:
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muralimohan A M &theme=ambient_gradient&hide_border=false&include_all_commits=false&count_private=false)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Muralimohan A M &theme=ambient_gradient&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muralimohan A M &theme=ambient_gradient&hide_border=false&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Muralimohan A M &theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Muralimohan A M &color=blue)
